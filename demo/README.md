@@ -1,6 +1,6 @@
 # Morphon visual demo
 
-A short tour of the Early Preview workspace.
+A short tour of the Early Preview workspace. The ideas behind these screens are in the [product introduction](../README.md) and in [How Morphon is organized](../docs/organization-en.md).
 
 ## Conversation and human control
 
