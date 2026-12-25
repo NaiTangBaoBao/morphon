@@ -1,10 +1,14 @@
 # Morphon 界面走查 · Workspace tour
 
-[安装与首次启动 · Install](../docs/install.md) · [开发版试验记录 · Field notes](field-notes.md) · [产品介绍](../README.md) · [English overview](../docs/organization-en.md)
+[开发版试验记录 · Field notes](field-notes.md) · [产品介绍](../README.md) · [English overview](../docs/organization-en.md)
 
-以下截图展示早期预览中已有会话的样子。第一次启动时，[工作区是空的](../docs/install.md#打开工作区)。
+以下截图来自早期预览。先看空白工作区，再看一场已有会话中的分工和文件变更。
 
-These early preview screenshots show an existing session. A [fresh installation](../docs/install.md#install-morphon-alpha-1) opens with an empty workspace.
+These screenshots show the early workspace, first with no sessions and then with assignments and file changes in an existing conversation.
+
+## 空白工作区 · Empty workspace
+
+![尚未创建会话的工作区 · The workspace before the first conversation](../assets/first-run.png)
 
 ## 对话 · Conversation
 

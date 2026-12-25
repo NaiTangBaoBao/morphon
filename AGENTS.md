@@ -4,7 +4,7 @@
 
 ## 这是什么仓库
 
-**产品材料与发布仓库。** 放 README、`RELEASES.md`、`demo/`、`assets/`、`docs/install.md`。
+**产品展示仓库。** 维护中英文产品介绍、界面走查和试验记录。
 
 源代码在 [`morphon-core`](../morphon-core)，**不要把源码或技术文档放进本仓库**。
 
@@ -23,7 +23,7 @@
 - 对外表述与 `morphon-core` 的实际行为一致，不承诺未实现的能力。
 - `RELEASES.md` 按版本追加，不改写已发布的历史条目。
 - 素材放 `assets/`、`demo/`，不引用个人机器路径。
-- 安装说明改 `docs/install.md`。
+- 不提供程序包、下载入口或安装指南。
 
 ## 提交
 

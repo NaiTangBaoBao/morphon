@@ -4,17 +4,17 @@
 
 People set the direction, define what counts as success, and decide which actions need their approval. The team divides up the work and checks the results. When a task comes back for revision, the next person or agent taking it on should be able to see what went wrong and what helped.
 
-[中文](../README.md) · [Install Alpha 1](install.md#install-morphon-alpha-1) · [Workspace tour](../demo/README.md) · [Development trials](../demo/field-notes.md#english)
+[中文](../README.md) · [Workspace tour](../demo/README.md) · [Development trials](../demo/field-notes.md#english)
 
-## What you can see today
+## The workspace and development trials
 
-The **[Alpha 1 preview](https://github.com/NaiTangBaoBao/morphon/releases/tag/v0.1.0-alpha.1)** came out on November 19, 2026 for Apple Silicon Macs and x86-64 Linux. It brings discussion, task assignments, and file changes into one workspace.
+The [workspace tour](../demo/README.md) follows a project conversation through task assignments, file changes, and decisions that need human approval.
 
 In a **December development trial**, an automated check passed a table with the right number of rows. Another member noticed that the table said the minimum was `1` when the smallest number was `2`. We had deliberately introduced the error. The author fixed the cell. On the next assignment, the author recorded a cell-by-cell check before handing the table to a reviewer. [Follow the review and the next two assignments](../demo/field-notes.md#english).
 
 ![The preview workspace with a conversation, goal, and member activity](../assets/overview.png)
 
-Read about [model selection and quota](#choosing-a-model-and-allocating-quota), [human approval](#what-people-decide-and-what-the-organization-decides), or [what each trial established](#where-the-early-preview-stands). The design below describes the longer-term direction.
+Read about [model selection and quota](#choosing-a-model-and-allocating-quota), [human approval](#what-people-decide-and-what-the-organization-decides), or [what each trial established](#what-the-trials-established). The design below describes the longer-term direction.
 
 ## The organization
 
@@ -146,15 +146,11 @@ These are two longer-term goals for Morphon.
 
 **Sustain a research project.** When two explanations fit the same data but lead to different conclusions, the team could identify an observation that would distinguish them. While waiting for new data, it could report what the available evidence supports, flag the uncertainty, and revisit the findings when the evidence changes.
 
-## Where the early preview stands
+## What the trials established
 
 | Scope | What we observed | What remains open |
 | --- | --- | --- |
-| [Alpha 1 preview](../demo/README.md) | The workspace shows conversations, work, changes, and pending decisions. | Long-term reliability without supervision. |
+| [Early workspace](../demo/README.md) | The workspace shows conversations, work, changes, and pending decisions. | Long-term reliability without supervision. |
 | [Review trial](../demo/field-notes.md#english) | A reviewer caught a deliberate error. The rejection and approved revision survived a restart. | How much rework a self-check prevents in ordinary use. |
 | [Two local projects](../demo/field-notes.md#what-happened-after-the-work-ended) | Six small goals closed in an eight-hour observation. We saw no further model calls after confirmation. | Work and approvals took about 32 minutes. The rest was mostly idle, leaving sustained load untested. |
 | Remote delivery trial | With separate human approval for each step, the team pushed a branch, opened a pull request, and merged it in one test repository. | Repeated deliveries across repositories and recovery from network interruptions. |
-
-## Downloads
-
-[Installation and first launch](install.md#install-morphon-alpha-1) · [GitHub Releases](https://github.com/NaiTangBaoBao/morphon/releases) · [Release notes](../RELEASES.md)

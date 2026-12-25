@@ -1,8 +1,8 @@
 # 一张统计表怎样改变了下一次复核
 
-[English](#english) · [产品介绍](../README.md) · [Alpha 1 界面](README.md)
+[English](#english) · [产品介绍](../README.md) · [界面走查](README.md)
 
-**2026 年 12 月，开发版试验。** 我们在隔离副本里观察 Morphon 怎样发现错误、修订交付，以及下一项任务能否用上这次的经验。以下结果来自后续开发版本，公开下载的 Alpha 1 早于这些试验。
+**2026 年 12 月，开发版试验。** 我们在隔离副本里观察 Morphon 怎样发现错误、修订交付，以及下一项任务能否用上这次的经验。
 
 ## 行数对了，最小值错了
 
@@ -51,7 +51,7 @@
 
 ### How one wrong cell changed the next review
 
-**December 2026, development builds.** These trials ran in isolated copies after the public Alpha 1 preview.
+**December 2026, development builds.** We used isolated project copies to see how members handled an error and whether the next task benefited from that experience.
 
 Both input lists contained `2, 3, 4`. We deliberately changed the first minimum from `2` to `1` before submission. The automated check counted rows, so it passed. An independent reviewer recalculated the values from the source and sent the table back. The author corrected that one cell. The same reviewer checked the revision line by line.
 
