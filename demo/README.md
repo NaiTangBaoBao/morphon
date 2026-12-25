@@ -1,27 +1,35 @@
-# Morphon visual demo
+# Morphon 界面走查 · Workspace tour
 
-A short tour of the Early Preview workspace. The ideas behind these screens are in the [product introduction](../README.md) and in [How Morphon is organized](../docs/organization-en.md).
+[安装与首次启动 · Install](../docs/install.md) · [开发版试验记录 · Field notes](field-notes.md) · [产品介绍](../README.md) · [English overview](../docs/organization-en.md)
 
-## Conversation and human control
+以下截图展示早期预览中已有会话的样子。第一次启动时，[工作区是空的](../docs/install.md#打开工作区)。
 
-A focused discussion stream keeps human instructions and agent responses readable. The surrounding workspace shows live member activity, current goals, summaries, and pending approvals.
+These early preview screenshots show an existing session. A [fresh installation](../docs/install.md#install-morphon-alpha-1) opens with an empty workspace.
 
-![Conversation workspace](../assets/overview.png)
+## 对话 · Conversation
 
-## Coordinated execution
+从中间的讨论看人交代了什么。右侧列出当前目标、成员动态和等待处理的事项。
 
-The work view turns a goal into visible tasks and real member activity. Progress is drawn from the running session rather than decorative sample charts.
+Read the conversation in the center. The panel on the right shows the current goal, member activity, and pending decisions.
 
-![Execution view](../assets/work.png)
+![讨论页，中间是会话，右边是目标和成员动态 · Conversation with the goal and member activity](../assets/overview.png)
 
-## Change review
+## 工作 · Work
 
-Code changes and review state stay connected to the same session, reducing the gap between deciding what to do and inspecting what changed.
+切到「工作」查看分工。每项任务旁边都能看到负责人和当前状态。
 
-![Change review](../assets/changes.png)
+Open Work to see who owns each task and where it stands.
 
-## Dark theme
+![工作页的任务列表及负责人 · Tasks and their owners](../assets/work.png)
 
-The complete workspace supports a low-light reading mode.
+## 变更 · Changes
 
-![Dark workspace](../assets/dark.png)
+在「变更」里选中文件，逐行查看修改和测试结果。
+
+Choose a file in Changes to inspect the diff and see the test result.
+
+![变更页展示文件列表和逐行差异 · Files and line-by-line changes](../assets/changes.png)
+
+## 深色主题 · Dark theme
+
+![深色主题下的讨论页 · Conversation in dark mode](../assets/dark.png)
